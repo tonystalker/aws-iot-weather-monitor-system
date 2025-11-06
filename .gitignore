@@ -1,0 +1,56 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# Env files
+.env
+.env.*
+!.example.env
+
+# Build / dist
+build/
+dist/
+.out/
+.next/
+.cache/
+coverage/
+
+# Bundled assets
+Codes/bundle.js
+Codes/views/index/bundle.js
+
+# Logs
+logs/
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.venv/
+venv/
+
+# AWS
+*.zip
+
+# Misc
+*.swp
+*.swo
+
+# Large binary docs
+TIH IoT Report.pdf
